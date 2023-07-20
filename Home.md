@@ -8,5 +8,5 @@ The following wiki is a layman's guide to maintaining our website (or any Jekyll
 ***
 
 
-**Are you a SpokenWeb team member, learning to create and edit Git pages for the first time?
+**Are you a SpokenWeb team member, learning to create and edit Git Pages for the first time?
 Visit the [SpokenWeb U Alberta sandbox](https://github.com/SpokenWebAlberta/sandbox), a copy of the site built specifically for training purposes.**
