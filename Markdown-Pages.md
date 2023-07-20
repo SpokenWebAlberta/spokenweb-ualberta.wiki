@@ -35,7 +35,7 @@ description: "Join us for a conversation with author Kit Dobson on methodologies
 ---
 ```
 ### Layouts
-- While page <i>content</i> is created and edited in Markdown... the page <i>layout</i> is built as a separate html files (See: [Layouts](https://github.com/SpokenWebAlberta/sandbox/wiki/Layouts)).
+- While page <i>content</i> is created and edited in Markdown... the page <i>layout</i> is built as a separate html files (See: [Layouts](https://github.com/SpokenWebAlberta/spokenweb-ualberta/wiki/Layouts)).
 - The 'layout' has a special field in the Markdown front matter.
 - Use the 'exhibit' layout for exhibits, 'event' for events, and 'default' for all other pages.
 - **e.g.**
