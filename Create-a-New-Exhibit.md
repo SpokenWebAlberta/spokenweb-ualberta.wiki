@@ -136,7 +136,7 @@ The Edmonton Journal, quoting Onufrijchuk, likened the series to “Sesame Stree
 *NOTE: The full citation should be written in MLA format.
 
 ## 8. Save Changes
-- See: [Saving Changes](https://github.com/SpokenWebAlberta/sandbox/wiki/Saving-Changes)
+- See: [Saving Changes](https://github.com/SpokenWebAlberta/spokenweb-ualberta/wiki/Saving-Changes)
 
 ## 9. Add Exhibit to Main Menu
 - In the main directory, navigate to the '**_config.yml**' YAML file.
