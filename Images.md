@@ -12,4 +12,4 @@
 ```
 
 ## Formatting Images
-- To learn more, see instructions on [Formatting Images](https://github.com/SpokenWebAlberta/sandbox/wiki/Create-a-New-Exhibit#image-formatting).
+- To learn more, see instructions on [Formatting Images](https://github.com/SpokenWebAlberta/spokenweb-ualberta/wiki/Create-a-New-Exhibit#image-formatting).
