@@ -11,6 +11,9 @@
 - [Programming Historian Markdown Tutorial](https://programminghistorian.org/en/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown)
 - [Kramdown Guide](https://kramdown.gettalong.org/quickref.html)
 
+## Git/GitHub
+- [Library Carpentry's Introduction to Git/GitHub](https://librarycarpentry.org/lc-git/)
+
 ## GitPages
 - [Quickstart Guide](https://docs.github.com/en/pages/quickstart)
 
