@@ -5,14 +5,13 @@
 
 
 
-## What are layouts for?
-- Create templates for different page layouts
-  e.g. default, exhibit, event
-- Written in html
+## What are layouts?
+- Page layouts are design templates that control how the page content appears.
+- Along with the "default" layout, you can create custom layouts for different types of pages. For example, the SpokenWeb UAlberta site has special layouts for event, exhibit, and object pages.
 
 ## Liquid
 - Liquid is a templating language used to combine different components into a single page.
-- e.g. the default page includes both 'header' and 'footer'.
+- e.g. The default page includes both 'header' and 'footer'.
 
 **Syntax:** curly brackets + percentage + 'includes' + .html file
 - {% includes filename.html  %}
